@@ -23,6 +23,11 @@ Sur le terrain, mon rôle a nécessité une forte autonomie et une grande réact
 * **Animation et Suivi :** Participation active à l'animation des réunions de chantier, rédaction des comptes-rendus d'activité et suivi technique des interventions.
 * **Gestion des Sous-traitants :** Transmission des directives claires aux entreprises intervenantes (ex: RV Multiservices pour la mise en place de la base vie) et vérification de l'avancement.
 
+<p align="center">
+  <img width="1413" height="990" alt="Capture d&#39;écran 2026-05-09 191148" src="https://github.com/user-attachments/assets/8b38bbab-57a7-4395-9674-e04d3cd54376" />
+  <br><em>Figure 1 : Extrait d'un profil en long du réseau (Axe R9-R1) détaillant les cotes terrains, radiers et pentes.</em>
+</p>
+
 ---
 
 ## 3. Évolution Professionnelle
